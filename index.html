@@ -242,6 +242,31 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:22px;width:min(850px,94
  .compareText{padding:17px}
  .chartBtn strong{font-size:.73rem}
 }
+
+/* Full campaign, in-class presentation */
+.stageMark:before,.badge:before{background:#08795d}
+.drill{display:inline-flex;align-items:center;gap:.45em;padding:.45em 0;color:var(--blue);font-size:1rem;line-height:1.45;font-weight:680;margin-top:.5em}
+.drill:hover{text-decoration:underline;text-underline-offset:.25em}
+.termList{font-variant-numeric:tabular-nums}
+.termList td,.termList th{padding:10px 8px}
+.termList tr>:not(:first-child){text-align:right}
+.termList td:not(:first-child){white-space:nowrap}
+.dailyClicks tr>:nth-child(2){text-align:left;white-space:normal}
+.dailyClicks tr>:first-child{white-space:nowrap}
+.allTerms tr>:first-child,.dailyClicks tr>:nth-child(2){font-weight:600;overflow-wrap:anywhere;white-space:normal}
+.termList tbody tr:nth-child(2n){background:#f7faff}
+.allTerms tbody tr:nth-last-child(-n+3),.dailyClicks tbody tr:last-child{background:#eaf2ff;color:#153d86;font-weight:700}
+.termList tr:last-child{border-top:2px solid #afc7ee}
+.mutedCell{color:var(--sub);font-weight:500}
+strong.inRead{color:#154196}
+.dcontent:has(.termList){overflow:auto}
+#budget .compareText strong{color:#113f9b}
+#budget .note{line-height:1.65}
+#budget .budgetTable{overflow:auto}
+.dhead .filters{flex-wrap:wrap}
+@media(max-width:680px){.termList th,.termList td{padding:9px 4px;font-size:.83rem;line-height:1.5}.termList th{white-space:normal}.termList tr>:first-child{padding-left:3px}.termList tr>:last-child{padding-right:2px}.dcontent:has(.termList){padding:6px 11px 14px}.dhead .filters button{font-size:.81rem;padding-inline:8px}.dcontent .termList td:first-child{word-break:normal}.drill{font-size:.92rem}.dcontent:has(.termList) p{font-size:.92rem}.dailyClicks tr>:first-child{width:17%}.termList tr>:last-child{width:25%}.allTerms tr>:first-child{width:42%}}
+@media(max-width:390px){.termList td,.termList th{font-size:.77rem}.dhead .filters button{font-size:.77rem;padding:5px}.dhead:has(.filters){padding-inline:12px}}
+
 </style>
 </head><body>
 <div id="page"><main class="wrap band"><div class="kicker">Google Ads · 2026.12.10–12.16</div>
@@ -304,8 +329,8 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:22px;width:min(850px,94
 <g class="air"><path d="M391 15L516 77L422 76Z" fill="#569cfa"/><path d="M392 15L516 77L448 68Z" fill="#fff"/><path d="M422 76L414 106L516 77Z" fill="#092d87"/><path d="M422 76L436 55L516 77Z" fill="#225bc0"/><path d="M366 72L516 77L414 98Z" fill="#2871f8"/><path d="M366 72L516 77L410 84Z" fill="#94c7ff"/></g>
 </svg></template>
 <script id="campaign-data" type="application/json">{
- "cutoff": "2026/12/16 21:36",
- "final": false,
+ "cutoff": "2026/12/16 23:59:59",
+ "final": true,
  "budget": 143,
  "dailyBudget": 52,
  "days": [
@@ -1197,7 +1222,7 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:22px;width:min(850px,94
    "「台 科大」「台 師 大」「ntu gsat」「國立 台灣 師範 大學」「台湾 科技 大学」「臺灣 科技 大學」を除外。他校を指定した検索への配信を減らそうとした。"
   ],
   [
-   "12/16 04:38",
+   "12/16 04:38:33",
    "平均每日預算從 NT$20 調高到 NT$52",
    "前幾天的報表顯示，預算可能限制了曝光機會。最後一天提高平均每日預算，觀察曝光和點擊的變化。課堂可用的廣告費仍為 NT$143。",
    "平均日予算をNT$20からNT$52へ変更",
@@ -1248,7 +1273,7 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:22px;width:min(850px,94
    "台中留学なら逢甲大学へ"
   ]
  ],
- "reviewed": "12/16 21:36",
+ "reviewed": "12/17 00:11",
  "audiences": [
   [
    "在日本比較留學選項的學生",
@@ -1284,7 +1309,311 @@ dialog{color:var(--ink);border:0;padding:0;border-radius:22px;width:min(850px,94
   "mobile": 5,
   "desktop": 0
  },
- "previousDailyBudget": 20
+ "previousDailyBudget": 20,
+ "checkedAt": "2026/12/17 00:11",
+ "searchTermsByDay": [
+  [
+   12,
+   "ntu cool",
+   3,
+   0,
+   0
+  ],
+  [
+   12,
+   "ntu dcard",
+   1,
+   0,
+   0
+  ],
+  [
+   13,
+   "台 科大",
+   1,
+   0,
+   0
+  ],
+  [
+   13,
+   "台湾 的 大学",
+   1,
+   0,
+   0
+  ],
+  [
+   13,
+   "國立 台灣 師範 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   13,
+   "ntu cool",
+   3,
+   0,
+   0
+  ],
+  [
+   14,
+   "台 科大",
+   10,
+   0,
+   0
+  ],
+  [
+   14,
+   "台湾 大学",
+   2,
+   0,
+   0
+  ],
+  [
+   14,
+   "台湾 大学 申请",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "台湾 科技 大学",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "台灣 大學 科 系",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "台灣 國立 大學 學費",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "臺灣 科技 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "ntu gsat",
+   1,
+   0,
+   0
+  ],
+  [
+   14,
+   "university taiwan",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台 师 大",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台 師 大",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台 師 大 報名",
+   2,
+   1,
+   29.8
+  ],
+  [
+   15,
+   "台湾 的 大学 排名",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台灣 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台灣 大學 dse 收 分",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "台灣 師範 大學 研究 所",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "國立 台灣 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "國立 臺灣 科技 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "國立 臺灣 師範 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "臺 大 研究 所 推 甄",
+   2,
+   0,
+   0
+  ],
+  [
+   15,
+   "đại học quốc gia đài loan",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "ntu pmba",
+   1,
+   0,
+   0
+  ],
+  [
+   15,
+   "ntust",
+   1,
+   1,
+   8.84
+  ],
+  [
+   15,
+   "pmba 台大",
+   2,
+   0,
+   0
+  ],
+  [
+   16,
+   "台湾 大学",
+   2,
+   0,
+   0
+  ],
+  [
+   16,
+   "台灣 大學",
+   2,
+   0,
+   0
+  ],
+  [
+   16,
+   "台灣 大學 有 哪些",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "台灣 大學 希望 入學",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "台灣 科技 大學",
+   4,
+   1,
+   21.38
+  ],
+  [
+   16,
+   "国立 台湾 大学",
+   6,
+   0,
+   0
+  ],
+  [
+   16,
+   "国立 台湾 师范 大学",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "國立 臺灣 大學",
+   5,
+   0,
+   0
+  ],
+  [
+   16,
+   "逢 甲",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "逢 甲 大學",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "臺 科大",
+   2,
+   0,
+   0
+  ],
+  [
+   16,
+   "ntu 碩士",
+   1,
+   0,
+   0
+  ],
+  [
+   16,
+   "ntust",
+   1,
+   1,
+   18.42
+  ]
+ ]
 }</script>
 <script>
 'use strict';
@@ -1305,6 +1634,7 @@ const day15=D.days.find(d=>d[0]===15),day16=D.days.find(d=>d[0]===16);
 const finished=D.final===true && D.cutoff>='2026/12/16 23:59:59';
 const cutoffClock=D.cutoff.split(' ')[1],statusText=()=>finished?t('全期統計','全期間集計'):t('階段性統計','中間集計');
 const date16=()=>finished?t('12/16 全天','12/16 終日'):t('12/16 截至 ','12/16 ')+cutoffClock+t('','まで');
+const lastCheck=D.checkedAt||D.cutoff;
 const ctr=(imps,n)=>finite(n)&&imps>0?n*100/imps:null;
 const cpc=(amount,n)=>finite(amount)&&n>0?amount/n:null;
 const pct2=n=>finite(n)?n.toFixed(2)+'%':'—';
@@ -1469,17 +1799,17 @@ function normalizeQuery(s){return s.normalize('NFKC').toLowerCase().replace(/台
 function openingQuestion(){
   if(share==='—'||!otherCost)return t('想讓日本人認識逢甲，我選的日文關鍵字帶來了哪些搜尋？','日本人に逢甲大学を知ってほしい。私が選んだキーワードは、どんな検索に結びついたのでしょうか。');
   const rate='<a class="rateLink" href="#intent">'+share+'</a>';
-  return t('我想讓日本人認識逢甲，為什麼有 '+rate+' 的廣告費花在跟其他大學有關的搜尋上？','日本人に逢甲大学を知ってほしい。なぜ広告費の'+rate+'が、他大学に関する検索に使われたのでしょうか。');
+  return t('我想讓日本人認識逢甲。這次有 '+rate+' 的廣告費花在提到其他大學的搜尋上。','日本人に逢甲大学を知ってもらうために出した広告。広告費の'+rate+'は、他大学名を含む検索に使われました。');
 }
 function actionsOverview(){
   const extra=D.keywords.filter(k=>k[2]===11),n=sum(extra,1);
   const obs=t([
     ['12/11','一開始選的詞太細，搜尋量偏低。','加入 '+extra.length+' 組較短的詞，包括「台灣的大學」和逢甲的校名。','新增的詞有 '+extra.filter(k=>k[1]>0).length+' 組帶來曝光，合計 <b>'+shown(n)+' / '+shown(total)+' 次</b>。兩批詞加入的時間不同。'],
-    ['12/14–15','有人在找其他學校的服務。','分兩次精準排除 8 組字詞，例如「ntu cool」。','整段期間有 <b>'+shown(otherClicks)+' 次點擊</b>與其他學校有關。要核對點擊時間，才能判斷排除後的情況。'],
+    ['12/14–15','有人在找其他學校的服務。','分兩次精準排除 8 組字詞，例如「ntu cool」。','12/16 還有 <b>2 次點擊</b>與台科大有關。排除清單沒有涵蓋所有寫法。'],
     ['12/16','報表顯示，預算可能限制了曝光機會。','凌晨 04:38 把平均每日預算從 '+tw(D.previousDailyBudget)+' 調高到 '+tw(D.dailyBudget)+'。','12/15 到 12/16，曝光 <b>'+shown(day15[1])+' → '+shown(day16[1])+'</b> 次，點擊 <b>'+shown(day15[2])+' → '+shown(day16[2])+'</b> 次。'+(finished?'兩天的搜尋需求可能不同。':'16 日只統計到 '+cutoffClock+'。')]
   ],[
     ['12/11','条件の多い登録語は検索量が少ない。','「台湾 大学」「逢甲大学」など、短い語を'+extra.length+'語追加。','追加した語のうち'+extra.filter(k=>k[1]>0).length+'語から <b>'+shown(n)+' / '+shown(total)+' 回</b>の表示。登録時期も異なります。'],
-    ['12/14–15','他大学のサービスを探す検索にも表示された。','「ntu cool」など計8語を2回に分け、完全一致で除外。','期間全体で他大学関連は <b>'+shown(otherClicks)+' クリック</b>。除外後の効果を判断するにはクリック時刻の照合が必要です。'],
+    ['12/14–15','他大学のサービスを探す検索にも表示された。','「ntu cool」など計8語を2回に分け、完全一致で除外。','16日にも台湾科技大学に関係する検索から <b>2クリック</b>。すべての表記を除外できたわけではありません。'],
     ['12/16','予算の制約で表示機会を逃している可能性があった。','午前4時38分に平均日予算を'+tw(D.previousDailyBudget)+'から'+tw(D.dailyBudget)+'に変更。','15日と16日で、表示 <b>'+shown(day15[1])+' → '+shown(day16[1])+' 回</b>、クリック <b>'+shown(day15[2])+' → '+shown(day16[2])+' 回</b>。'+(finished?'日ごとに検索需要は異なります。':'16日は'+cutoffClock+'までの集計です。')]
   ]);
   const labels=t(['遇到的問題','我做的調整','觀察到的結果'],['気づいた問題','試した対策','確認できた結果']);
@@ -1505,17 +1835,83 @@ function budgetView(){
   ];
   const tablePart=table([t('指標','指標'),t('12/15 全天','12/15 終日'),date16(),t('差異','差')],rows.map(([name,a,b,fmt,kind])=>[name,fmt(a),fmt(b),signedChange(a,b,kind)]),'budgetRows');
   const tone=finished?t('兩天的搜尋需求、競爭程度都可能不同。','日によって検索需要や競合の状況も異なります。'):t('15 日是全天，16 日只統計到 '+cutoffClock+'。','15日は終日、16日は'+cutoffClock+'までの集計です。');
-  const span=finished?'06:00–24:00':'06:00–'+cutoffClock.slice(0,2)+':00';
+
   const n=finite(day15[2])&&finite(day16[2])?day15[2]+day16[2]:null;
   return '<div class="compareGrid"><div><div class="budgetTable">'+tablePart+'</div>'+
-    '<p class="note">'+t('台灣時間。12/16 顯示調整後的平均每日預算。點閱率的差異以百分點表示。','台湾時間。16日の平均日予算は変更後の設定値。クリック率の差はパーセントポイントで示します。')+'</p>'+
+    '<p class="note">'+t('台灣時間。12/16 凌晨 04:38 調高預算，當天 00:00–02:00 仍用原設定。點閱率的差異以百分點表示。','台湾時間。増額は16日の午前4時38分。両日とも午前0〜2時を含み、この時間帯は16日も変更前の予算です。')+'</p>'+
     '<div class="classFund"><span>'+t('本次廣告費用 / 可用經費','累計広告費 / 課題の広告費枠')+'</span><strong>'+tw(cost)+' / '+tw(D.budget)+'</strong></div></div>'+
     '<div class="compareText"><h3>'+t('我觀察到的變化','観察できた変化')+'</h3>'+
     '<div class="budgetDelta"><div><small>CTR</small><b>'+signedChange(c15,c16,'pct')+'</b></div><div><small>'+t('平均 CPC','平均 CPC')+'</small><b>'+signedChange(a15,a16,'cash')+'</b></div></div>'+
     '<p>'+tone+t('兩天合計只有 '+shown(n)+' 次點擊，還無法判斷這些變化是不是調高預算造成的。','2日間でクリックは計'+shown(n)+'回。予算を上げたことが変化の原因かは判断できません。')+'</p>'+
-    '<h3>'+t('怎麼比會更公平？','どう比べるとよいか')+'</h3>'+
-    '<p>'+t('我在 12/16 凌晨 04:38 才調高預算，當天 00:00–02:00 仍用原設定。下次會先比較兩天同樣的時段（'+span+'），再看點擊來自哪些搜尋。','変更は16日の午前4時38分。午前0〜2時は変更前の設定です。次は両日を同じ時間帯（'+span+'）にそろえ、どんな検索でクリックされたかも比べます。')+'</p></div></div>';
+    budgetInsight()+'</div></div>';
 }
+
+// 匯總同一筆搜尋字詞的逐日資料。保留原字形、空格與未顯示的差額。
+const rawTerms=D.searchTermsByDay||[];
+const termTotals=new Map();
+for(const [day,term,imp,count,fee] of rawTerms){
+  if(!termTotals.has(term))termTotals.set(term,[term,0,0,0]);
+  const row=termTotals.get(term);
+  row[1]+=imp;row[2]+=count;row[3]+=Math.round(fee*100);
+}
+const termRows=[...termTotals.values()].map(([term,m,n,c])=>[term,m,n,c/100])
+  .sort((a,b)=>b[2]-a[2]||b[1]-a[1]||b[3]-a[3]||a[0].localeCompare(b[0],'zh-Hant'));
+const visibleImps=sum(termRows,1),visibleClicks=sum(termRows,2),visibleFee=sum(termRows,3);
+const dataAligned=rawTerms.length>0&&queryCheck&&finite(total)&&visibleImps<=total&&
+  visibleClicks===clicks-sum(queriesOf('hidden'),1)&&matchesCost(visibleFee+sum(queriesOf('hidden'),2),cost)&&
+  D.days.every(([d,im,cl,fee])=>{
+    const r=rawTerms.filter(v=>v[0]===d);
+    return sum(r,2)<=im&&sum(r,3)<=cl&&Math.round(sum(r,4)*100)<=Math.round(fee*100);
+  })&&D.queries.filter(r=>r[0]).every(([term,c,fee])=>{
+    const x=termTotals.get(term);return x&&x[2]===c&&matchesCost(x[3]/100,fee);
+  });
+const missingFee=(a,b)=>(Math.round(a*100)-Math.round(b*100))/100;
+const unreported=()=>t('未顯示的搜尋字詞','非表示の検索語句');
+function byDateClicks(){
+  const rows=[];
+  for(const [day,im,cl,fee] of D.days){
+    if(!cl)continue;
+    const daily=rawTerms.filter(r=>r[0]===day);
+    for(const r of daily.filter(r=>r[3]>0)){
+      rows.push(['12/'+day,safe(r[1]),shown(r[3]),tw(r[4])]);
+    }
+    const missing=cl-sum(daily,3);
+    if(missing>0)rows.push(['12/'+day,'<span class="mutedCell">'+t('未顯示','非表示')+'</span>',missing,tw(missingFee(fee,sum(daily,4)))]);
+  }
+  rows.push([t('總計','合計'),'—',shown(clicks),tw(cost)]);
+  return '<p class="note">'+t('僅列出有點擊的日期。未顯示的部分，是用當日總計扣掉報表中看得到的次數和費用。','クリックがあった日だけを表示しています。非表示分は各日の合計から、その日に開示された語句の実績を引いた値です。')+'</p>'+
+    table(t(['日期','搜尋字詞','點擊','費用'],['日付','検索語句','クリック','費用']),rows,'termList dailyClicks');
+}
+function allSearchTerms(){
+  const rows=termRows.map(r=>[safe(r[0]),r[1],r[2],tw(r[3])]);
+  rows.push([t('可見字詞小計','表示された語句の小計'),visibleImps,visibleClicks,tw(visibleFee)]);
+  rows.push([unreported(),total-visibleImps,clicks-visibleClicks,tw(missingFee(cost,visibleFee))]);
+  rows.push([t('活動總計','キャンペーン合計'),total,clicks,tw(cost)]);
+  return '<p class="note">'+t('Google Ads 列出 '+termRows.length+' 組搜尋字詞，涵蓋 '+visibleImps+' 次曝光。另有 '+(total-visibleImps)+' 次曝光未顯示字詞。原文保留不同字形和空格，依點擊、曝光次數排序。','Google 広告で確認できたのは'+termRows.length+'種類、'+visibleImps+'表示分。残る'+(total-visibleImps)+'表示分の語句は非表示です。原文の表記と空白を保ち、クリック数、表示回数の順に並べました。')+'</p>'+
+    table(t(['搜尋字詞原文','曝光','點擊','費用'],['検索語句の原文','表示','クリック','費用']),rows,'termList allTerms');
+}
+function searchDetailView(){
+  if(dataAligned)$('filterbox').innerHTML=filters(t(['點擊明細','按日期','全部字詞（'+termRows.length+'）'],['クリック明細','日別','全語句（'+termRows.length+'）']),qType,'choose');
+  if(dataAligned&&qType===1)return byDateClicks();
+  if(dataAligned&&qType===2)return allSearchTerms();
+  return '<p class="note">'+t('第一欄是我設定的關鍵字，第二欄是 Google Ads 顯示的實際搜尋字詞。這裡只列出有點擊的資料。','1列目は登録したキーワード、2列目はレポートに表示された検索語句です。ここではクリックがあったものだけを載せています。')+'</p>'+queryDetailTable(true);
+}
+function budgetInsight(){
+  if(!dataAligned)return '';
+  const stats=day=>{
+    const rows=rawTerms.filter(x=>x[0]===day[0]);
+    return [sum(rows.filter(x=>classify([x[1]])==='school'),3),day[2]-sum(rows,3)];
+  };
+  const [prev,hidden15]=stats(day15),[last,hidden16]=stats(day16);
+  if(prev===last&&hidden15===0&&hidden16===1&&last===day15[2]&&last+1===day16[2]){
+    return '<h3>'+t('多的那一次點擊來自哪裡？','1回増えたクリックの内訳')+'</h3><p>'+
+    t('15 日和 16 日各有 <strong>'+last+' 次</strong>點擊來自提到其他大學的搜尋。16 日還有 1 次點擊，對應到我設定的「逢甲大学」。Google 沒有顯示對方打了什麼。','他大学名を含む検索からのクリックは両日とも<strong>'+last+'回</strong>。16日はほかに登録語「逢甲大学」で1回ありました。実際に入力された語句は非表示です。')+'</p>'+
+    '<button class="drill" type="button" onclick="openSheet(\'queries\',1)">'+t('查看每日點擊與費用','日別のクリックと費用を見る')+' <span aria-hidden="true">↗</span></button>';
+  }
+  return '<h3>'+t('每天的搜尋有何不同？','日ごとの検索の違い')+'</h3><p>'+t('提到其他學校的搜尋在 15 日帶來 '+prev+' 次點擊，16 日帶來 '+last+' 次。','他大学の名前が含まれる検索からのクリックは15日が'+prev+'回、16日が'+last+'回でした。')+'</p>';
+}
+
+
 function attribution(){
   if(!queryCheck)return '<p class="notice">'+t('搜尋字詞明細與活動總計還沒核對完成，暫不顯示費用占比。','検索語句の明細とキャンペーン合計を照合中のため、費用の割合は保留しています。')+'</p>';
   const groups=[
@@ -1540,8 +1936,10 @@ function queryDetailTable(withTotal=false){
   return table(labels,rows,'searchRows');
 }
 function queryNote(){
-  const broad=wordRow('台湾 大学'),name=wordRow('逢甲大学');
-  return '<p class="note keyNote">'+t('我設定的「台湾 大学」（台灣的大學）帶來 '+shown(broad?.[1])+' 次曝光、'+shown(broad?.[4])+' 次點擊。「逢甲大学」（逢甲大學）帶來 '+shown(name?.[1])+' 次曝光、'+shown(name?.[4])+' 次點擊。報表沒顯示的搜尋字詞，我保留為未知。','「台湾 大学」は'+shown(broad?.[1])+'表示・'+shown(broad?.[4])+'クリック、「逢甲大学」は'+shown(name?.[1])+'表示・'+shown(name?.[4])+'クリック。レポートに出ない検索語句は不明のままにしました。')+'</p>';
+  const broad=wordRow('台湾 大学');
+  const exact=termTotals.get('台湾 大学');
+  if(!dataAligned||!exact)return '<p class="note keyNote">'+t('報表未顯示的搜尋字詞，保留為未知。','確認できない検索語句は不明としました。')+'</p>';
+  return '<p class="note keyNote">'+t('<strong class="inRead">同樣是「台湾 大学」，數字為什麼不同？</strong> 我設定的這組關鍵字帶來 '+shown(broad?.[1])+' 次曝光、'+shown(broad?.[4])+' 次點擊。報表裡，搜尋字詞剛好寫成「台湾 大学」的只有 '+exact[1]+' 次曝光、'+exact[2]+' 次點擊。','<strong class="inRead">同じ「台湾 大学」でも集計が違います。</strong> 登録キーワードとしては'+shown(broad?.[1])+'回表示、'+shown(broad?.[4])+'クリック。開示された検索語句で表記が「台湾 大学」だった行は'+exact[1]+'回表示、'+exact[2]+'クリックでした。')+'</p>';
 }
 function paint(){
 document.documentElement.lang=t('zh-Hant-TW','ja');
@@ -1560,10 +1958,10 @@ $('page').innerHTML=`
 <div class="kicker">Google Ads &nbsp; / &nbsp; ${t('搜尋廣告成效報告','検索広告レポート')}</div>
 <h1>${t('日文搜尋廣告，<br><span>觸及了誰？</span>','日本語の広告は、<br><span>誰に届いた？</span>')}</h1>
 <p class="lead opening">${openingQuestion()}</p><p class="subhero">${t('逢甲大學全球行銷碩士班・搜尋廣告實作','逢甲大学グローバルマーケティング修士課程の検索広告')}</p>
-<div class="meta"><span>${icons[7]}石島源太</span><span>${icons[8]}2026.12.10 – 12.16</span><span class="stageMark">${statusText()} · ${D.cutoff.slice(5)} UTC+8</span></div>
+<div class="meta"><span>${icons[7]}石島源太</span><span>${icons[8]}2026.12.10 – 12.16</span><span class="stageMark">${finished?t('投放已結束','配信終了'):statusText()}</span></div>
 </div></div>${$('art').innerHTML}</div>
 <div class="wrap"><div class="metrics">${measures.map((v,i)=>'<div class="metric"><div>'+icons[i]+labels[i]+'</div><strong class="num" '+(i===0?'id="counter"':'')+'>'+v+'</strong></div>').join('')}</div>
-<div class="dataNote"><span class="badge">${statusText()}　${D.cutoff}（${t('台灣時間','台湾時間')}）</span><span>${!clicks?t('目前沒有點擊，平均每次點擊費用尚無法計算。','クリックがないため、平均クリック単価は算出できません。'):t('點閱率以總點擊數除以總曝光次數計算。','クリック率は総クリック数を総表示回数で割って算出。')}</span></div></div></section>
+<div class="dataNote"><span class="badge">${statusText()}　${lastCheck} ${t('查閱（台灣時間）','確認（台湾時間）')}</span><span>${!clicks?t('目前沒有點擊，平均每次點擊費用尚無法計算。','クリックがないため、平均クリック単価は算出できません。'):t('Google Ads 報表可能延遲更新。','Google 広告の集計には反映の遅れがあります。')}</span></div></div></section>
 <section class="band tint" id="design"><div class="wrap grid">
 <div class="text">${intro('Audience & Strategy',t('為什麼想把廣告投給日本人？','なぜ日本人を選んだのか'))}
 <p class="lead">${t('我在台灣生活了兩年。不管是住在日本的朋友，還是我在台灣認識的日本人，大家常常聊到找工作和辦簽證的煩惱。','台湾で生活して2年。日本にいる友達も、台湾で知り合った日本人も、みんな就職やビザの悩みをよく話していました。')}</p>
@@ -1626,7 +2024,7 @@ ${intro('Budget comparison',t('調高預算後，點擊有什麼變化？','予�
 ${budgetView()}
 </div></section>
 <section class="band tint" id="intent"><div class="wrap">
-<div class="secHead"><div>${intro('Search intent',t(shown(clicks)+' 次點擊，大家在找哪所學校？',shown(clicks)+'回のクリック、どの学校を探していた？'))}</div>${openBtn(t('查看點擊明細','クリックの明細を見る'),'queries','link')}</div>
+<div class="secHead"><div>${intro('Search intent',t(shown(clicks)+' 次點擊，大家在找哪所學校？',shown(clicks)+'回のクリック、どの学校を探していた？'))}</div>${openBtn(t('查看點擊明細與搜尋字詞','クリックと検索語句の明細'),'queries','link')}</div>
 ${attribution()}
 <div class="queryBody">${queryDetailTable()}${queryNote()}</div>
 <details class="fullKeywords"><summary>${t('查看所有帶來曝光的關鍵字','表示のあった登録語をすべて見る')}</summary>
@@ -1635,14 +2033,14 @@ ${table(t(['我設定的關鍵字','曝光','點擊','費用'],['登録キーワ
 <p class="lead">${t('我選「台湾 大学」時，想到的是「台灣有哪些大學可以念？」但輸入「台 師 大 報名」的人，可能已經選好學校，正在找報名入口。','私が「台湾 大学」で想像したのは「台湾にはどんな大学がある？」という人。でも「台 師 大 報名」と打った人は、すでに志望校を決めて、申し込み先を探していたかもしれません。')}</p>
 <p class="note" style="margin-top:18px">${t('我用的是詞組比對，意思相近的搜尋也可能觸發廣告。這裡的搜尋意圖是根據字詞做的推測。','フレーズ一致では、意味が近い検索にも広告が表示されます。検索の目的は語句から推測したものです。')}</p></div>
 <div class="card qtext"><h3>${t('為什麼排除了，還要回頭看？','除外した言葉をもう一度確認する理由')}</h3>
-<p>${t('12/14 先排除「ntu cool」和「ntu dcard」，隔天再排除 6 組。但「台 師 大 報名」比「台 師 大」多了兩個字，「臺灣」和「台灣」的寫法也不同。','12月14日に「ntu cool」と「ntu dcard」、翌日に6語を除外しました。「台 師 大」と「台 師 大 報名」では末尾が異なり、「臺灣」と「台灣」には表記の違いもあります。')}</p>
-${detail(t('精準排除的限制','完全一致の除外と限界'),t('只排除完整字詞，不一定能涵蓋有其他字詞或不同寫法的搜尋。這是整段期間的報表，還要核對點擊時間，才能判斷點擊發生在排除之前或之後。','完全一致の除外では、追加の言葉や別表記まで除けるとは限りません。全期間の集計だけでは、クリックと除外設定の前後関係は分かりません。'))}
+<p>${t('我在 12/15 排除了「臺灣 科技 大學」。隔天，「台灣 科技 大學」和「ntust」仍各有 1 次點擊。前者用「台」代替「臺」，後者是英文縮寫。','15日に「臺灣 科技 大學」を完全一致で除外。翌日も「台灣 科技 大學」と「ntust」から各1クリックありました。「臺」と「台」の違い、英語の略称に気づきました。')}</p>
+${detail(t('精準排除的限制','完全一致の除外と限界'),t('我還排除了「台 師 大」，但「台 師 大 報名」多了兩個字。這次點擊和排除都在 12/15，單看日期，無法確認哪個在前。','「台 師 大」を除外しましたが、「台 師 大 報名」には「報名」が加わります。このクリックと除外は両方とも15日で、日付だけでは前後関係を判断できません。'))}
 ${detail(t('前期沒花錢，為什麼還可能受預算限制？','配信初期、広告費がゼロでも予算が影響した？'),t('12/11 至 12/13，每天因預算而錯失的搜尋曝光比重估計都超過 90%。這是整個活動可能錯過的曝光機會，無法單獨解釋日本的數字，也不代表花掉九成經費。','12/11〜13は各日、検索広告の予算によるインプレッション損失率が90%超。キャンペーン全体で逃した表示機会の推計で、予算の消化率や日本だけの数値とは異なる。'))}
 ${detail(t('廣告與官網之間','広告と公式サイトのつながり'),t('「台湾 大学」的品質分數在 12/14 是 2/10，12/16 是 4/10，到達網頁體驗仍低於平均。日文廣告連到以中文為主的官網，語言是否造成困擾，還需要問過讀者才知道。','「台湾 大学」の品質スコアは12月14日の2/10から16日は4/10に変わり、リンク先の利便性は平均以下でした。日本語の広告から中国語中心の公式サイトへ移ることが負担かどうかは未検証です。'))}</div></div>
 </div></section>
 <section id="region" class="band"><div class="wrap">
 ${intro('Geography & devices',t('在日本曝光 '+shown(jp)+' 次，點擊 '+shown(jpClicks)+' 次','日本国内で'+shown(jp)+'回表示、クリックは'+shown(jpClicks)+'回'))}
-<p class="lead">${t('我希望接觸日本人，但報表只能推估使用者在哪裡。台灣有 '+shown(taiwan?.[2])+' 次曝光、'+shown(taiwan?.[5])+' 次點擊。光看所在地，無法知道在台灣點擊廣告的人當中有沒有日本人。','広告を届けたかったのは日本人です。台湾では'+shown(taiwan?.[2])+'回表示され、'+shown(taiwan?.[5])+'回クリックされました。推定所在地だけでは、その中に日本人がいたかは分かりません。')}</p>
+<p class="lead">${t('我希望接觸日本人，但報表只能推估使用者在哪裡。台灣有 '+shown(taiwan?.[2])+' 次曝光、'+shown(taiwan?.[5])+' 次點擊。我自己就是住在台灣的日本人。光看所在地，無法判斷點擊者的國籍。','広告を届けたかったのは日本人です。台湾では'+shown(taiwan?.[2])+'回表示され、'+shown(taiwan?.[5])+'回クリックされました。私自身、台湾に住む日本人です。推定所在地だけでは、クリックした人の国籍は分かりません。')}</p>
 <div class="grid geo"><div id="world"></div><div class="mapStats" id="mapList"></div></div>
 <div class="devices"><h3>${t('各裝置曝光次數','端末別の表示回数')}</h3><b>${t('手機','スマホ')}　${shown(D.mobile)}（${ratio(D.mobile,total)}）</b><div class="track"><i style="width:${ratio(D.mobile,total)}"></i></div><span>${t('電腦','パソコン')}　${shown(D.desktop)}</span></div>
 ${D.deviceClicks&&finite(D.deviceClicks.mobile)&&finite(D.deviceClicks.desktop)&&D.deviceClicks.mobile+D.deviceClicks.desktop===clicks?'<p class="note">'+t('手機有 '+D.deviceClicks.mobile+' 次點擊，電腦有 '+D.deviceClicks.desktop+' 次。','クリックはスマホ'+D.deviceClicks.mobile+'回、パソコン'+D.deviceClicks.desktop+'回でした。')+'</p>':''}
@@ -1655,7 +2053,7 @@ ${intro('Takeaways',t('朋友說的「推薦」，我漏看了什麼？','友達
 <div><article><h3>${t('下次我想怎麼驗證？','次に確かめたいこと')}</h3><p>${t('我想分開看日本和台灣的結果。先固定文案、預算和時段，試試兩組只差「推薦」的日文關鍵字。先看有沒有曝光，再比較有多少點擊來自想比較學校的搜尋，以及花了多少錢。','次回は日本と台湾を分け、広告文・予算・時間帯をそろえて「台湾 大学」と「台湾 大学 おすすめ」を試します。表示の有無を確認し、学校比較に関する検索からのクリック数と費用を比べます。')}</p></article>
 <article><h3>${t('點擊代表看過首頁嗎？','クリックとページ閲覧の違い')}</h3><p>${t('廣告連到系所首頁，但 12/14 看到的網頁瀏覽目標指向「國際雙聯」內頁，另有來電目標。這 '+shown(clicks)+' 次點擊無法告訴我有多少人真的看過首頁。','広告のリンク先は修士課程のトップです。12月14日に確認した閲覧目標は「國際雙聯」の下層ページで、電話目標もありました。'+shown(clicks)+'回のクリックから、トップページを見た人数までは分かりません。')}</p></article></div></div>
 <blockquote class="revealLine">${t('這次我學到，知道消費者會搜尋什麼，還不夠。<br>我還需要了解，他們<strong>為什麼這樣搜尋</strong>。','今回学んだのは、消費者が何を検索するかを知るだけでは十分ではないということです。<br><strong>なぜそう検索するのか</strong>まで、理解する必要があります。')}</blockquote>
-<small class="source">${t('資料來自 Google Ads 搜尋廣告活動報表，不含 P-MAX。搜尋意圖由我依字詞判讀。','Google 広告の検索キャンペーンのみを集計。P-MAXは除外。検索意図は発表者の解釈です。')}　${D.cutoff} UTC+8 · ${statusText()}</small>
+<small class="source">${t('資料來自 Google Ads 搜尋廣告活動，不含 P-MAX。統計至 12/16 23:59，12/17 查閱。搜尋意圖由我依字詞判讀。','Google 広告の検索キャンペーンのみを集計。P-MAXは除外。12月16日23時59分までの実績を17日に確認。検索意図は私の解釈です。')}　${lastCheck} UTC+8 · ${statusText()}</small>
 </div></section></main>
 <footer class="footer"><div class="wrap row"><span>${t('逢甲大學全球行銷碩士班　·　行銷資料科學與洞察','逢甲大学 グローバルマーケティング修士課程')}　·　2026</span><a href="#home">${t('回到頁首','先頭へ戻る')}</a></div></footer>`;
 adView();hist(histDay);chart(view);showMap(mapId);
@@ -1709,18 +2107,18 @@ let a=D.locations[idx],x=(a[3]+180)*2,y=(87-a[4])*2,sx=x>420?-76:76,sy=y<120?49:
 $('world').innerHTML='<svg viewBox="0 0 720 312" role="img" aria-label="'+a[+J()]+' '+a[2]+'"><defs><pattern id="dot" width="2.8" height="2.8" patternUnits="userSpaceOnUse"><circle cx="1.4" cy="1.4" r="1.07" fill="#9dbbe2"/></pattern></defs><path fill="url(#dot)" transform="translate(360 174) scale(2 -2)" d="'+shape+'"/>'+markers+'<g transform="translate('+x+' '+y+')"><circle r="12" stroke="#1952e0" fill="none"/><path d="M0 0 L'+sx+' '+sy+'" stroke="#143b9a" fill="none"/><g transform="translate('+sx+' '+sy+')"><rect x="-59" y="-19" width="118" height="38" rx="9" fill="#112c5c"/><text y="6" fill="white" font-size="17" font-weight="600" text-anchor="middle">'+a[+J()]+'　'+a[2]+'</text></g></g></svg>';
 $('mapList').innerHTML=D.locations.map((r,i)=>'<div class="maprow '+(idx===i?'active ':'')+(r[2]?'':'zero')+'"><button aria-pressed="'+(idx===i)+'" onclick="showMap('+i+')">'+r[+J()]+'</button><b>'+r[2]+'</b><small>'+ratio(r[2],total)+'</small></div>').join('')}
 function table(head,rows,cls='align'){return '<table class="'+cls+'"><thead><tr>'+head.map(l=>'<th>'+l+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
-function openSheet(type){modalType=type;word='';qType=0;let dic={kw:t('關鍵字清單','登録キーワード'),ads:t('全部廣告文案與理由','広告文と選んだ理由'),queries:t('實際搜尋字詞','実際の検索語句')};$('sheet').innerHTML='<div class="dhead"><div class="row"><h2 id="sheetTitle">'+dic[type]+'</h2><button class="close" autofocus aria-label="'+t('關閉','閉じる')+'" onclick="this.closest(\'dialog\').close()">×</button></div><div id="filterbox"></div>'+(type==='kw'?'<input class="search" id="findWord" type="search" oninput="word=this.value;fillRows()" aria-label="'+t('搜尋關鍵字','検索')+'" placeholder="'+t('輸入中文或日文，例如「留學」或「留学」','検索　例「留学」')+'">':'')+'</div><div class="dcontent" id="bodyTable"></div>';fillRows();$('sheet').showModal();document.body.style.overflow='hidden';$('sheet').scrollTop=0}
+function openSheet(type,start=0){modalType=type;word='';qType=start;let dic={kw:t('關鍵字清單','登録キーワード'),ads:t('全部廣告文案與理由','広告文と選んだ理由'),queries:t('實際搜尋字詞','実際の検索語句')};$('sheet').innerHTML='<div class="dhead"><div class="row"><h2 id="sheetTitle">'+dic[type]+'</h2><button class="close" autofocus aria-label="'+t('關閉','閉じる')+'" onclick="this.closest(\'dialog\').close()">×</button></div><div id="filterbox"></div>'+(type==='kw'?'<input class="search" id="findWord" type="search" oninput="word=this.value;fillRows()" aria-label="'+t('搜尋關鍵字','検索')+'" placeholder="'+t('輸入中文或日文，例如「留學」或「留学」','検索　例「留学」')+'">':'')+'</div><div class="dcontent" id="bodyTable"></div>';fillRows();$('sheet').showModal();document.body.style.overflow='hidden';$('sheet').scrollTop=0}
 function choose(n){qType=n;fillRows();$('sheet').scrollTop=0}
 function fillRows(){
 let type=modalType,out='';
 if(type==='kw'){
 let options=t(['全部','首批 50 組','新增 18 組','有曝光','暫停'],['すべて','当初50語','追加18語','表示あり','停止中']);$('filterbox').innerHTML=filters(options,qType,'choose');
 let ks=D.keywords.filter(k=>[true,k[2]===10,k[2]===11,k[1]>0,!k[3]][qType]&&[k[0],zhGloss[k[0]]||''].some(x=>normalizeQuery(x).includes(normalizeQuery(word))));
-out='<p class="note">'+ks.length+' / '+D.keywords.length+'　·　'+t('啟用不代表一定會曝光。','有効でも必ず表示されるとは限りません。')+'</p>'+table(t(['加入','中文意思與日文原文','狀態','曝光'],['登録','キーワード','状態','表示']),ks.map(k=>['12/'+k[2],bilingual(k[0]),'<span class="tag nowrap">'+(k[3]?t('啟用','有効'):t('暫停','停止'))+'</span>',k[1]]));
+out='<p class="note">'+ks.length+' / '+D.keywords.length+'　·　'+t('狀態是關鍵字本身的設定，整個活動已結束。','状態は個々の登録語の設定です。キャンペーンの配信は終了しています。')+'</p>'+table(t(['加入','中文意思與日文原文','狀態','曝光'],['登録','キーワード','状態','表示']),ks.map(k=>['12/'+k[2],bilingual(k[0]),'<span class="tag nowrap">'+(k[3]?t('啟用','有効'):t('暫停','停止'))+'</span>',k[1]]));
 }else if(type==='ads'){
 $('filterbox').innerHTML=filters(t(['標題 15','說明 4'],['見出し 15','説明文 4']),qType,'choose');
 out=(J()?'':'<p class="note">上方是中文翻譯，下方是我在 Google Ads 輸入的日文原文。</p>')+table(['#',t('中文翻譯與日文原文','原文'),t('為什麼這樣寫','選定理由')],D.ads.slice(qType?15:0,qType?19:15).map((a,i)=>[i+1,bilingual(a[0]),safe(a[J()?2:1])]),'orig');
- }else{out='<p class="note">'+t('僅列出有點擊的搜尋。第一欄是我設定的關鍵字，第二欄是報表中能看到的搜尋字詞。','クリックがあった検索のみ。左から、登録した語とレポートで確認できた実際の検索語句です。')+'</p>'+queryDetailTable(true)}
+ }else{out=searchDetailView()}
 $('bodyTable').innerHTML=out}
 $('sheet').addEventListener('close',()=>document.body.style.overflow='');
 $('sheet').addEventListener('click',e=>{if(e.target===$('sheet')){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
