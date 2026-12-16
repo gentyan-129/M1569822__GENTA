@@ -267,6 +267,9 @@ strong.inRead{color:#154196}
 @media(max-width:680px){.termList th,.termList td{padding:9px 4px;font-size:.83rem;line-height:1.5}.termList th{white-space:normal}.termList tr>:first-child{padding-left:3px}.termList tr>:last-child{padding-right:2px}.dcontent:has(.termList){padding:6px 11px 14px}.dhead .filters button{font-size:.81rem;padding-inline:8px}.dcontent .termList td:first-child{word-break:normal}.drill{font-size:.92rem}.dcontent:has(.termList) p{font-size:.92rem}.dailyClicks tr>:first-child{width:17%}.termList tr>:last-child{width:25%}.allTerms tr>:first-child{width:42%}}
 @media(max-width:390px){.termList td,.termList th{font-size:.77rem}.dhead .filters button{font-size:.77rem;padding:5px}.dhead:has(.filters){padding-inline:12px}}
 
+html[lang="zh-Hant-TW"] #keywords h2{text-wrap:balance}
+html[lang="zh-Hant-TW"] :is(#lesson span[lang="ja"],#keywords h2 .kwResult){white-space:nowrap}
+html[lang="zh-Hant-TW"] :is(.spoken,.interviews) span[lang="ja"]{word-break:keep-all;overflow-wrap:anywhere}
 </style>
 </head><body>
 <div id="page"><main class="wrap band"><div class="kicker">Google Ads · 2026.12.10–12.16</div>
@@ -1990,7 +1993,7 @@ $('page').innerHTML=`
 <div class="who">${D.audiences.map((a,i)=>'<article><span class="whoid">0'+(i+1)+'</span><h3>'+a[+J()]+'</h3><p>'+a[2+Number(J())]+'</p><div class="examples">'+a.slice(4).map(k=>'<div>'+bilingual(k)+'</div>').join('')+'</div></article>').join('')}</div>
 <p class="note">${t('這三種情境是我想像的。每一組關鍵字都附上中文意思和我實際使用的日文。簽證和就業是談話的起點，點進廣告後看到的是系所和課程介紹。','ここに示したのは私が想定した場面と、実際に広告に登録した言葉です。就職やビザの悩みを出発点に、大学院で何を学べるかを紹介する公式サイトへ誘導しました。')}</p></div></section>
 <section class="band" id="keywords"><div class="wrap"><div class="grid leftWide">
-<div>${intro('Keywords',t(D.keywords.length+' 組關鍵字，只有 '+displayed.length+' 組帶來曝光',D.keywords.length+'語のうち、表示につながったのは'+displayed.length+'語'))}
+<div>${intro('Keywords',t(D.keywords.length+' 組關鍵字，<span class="kwResult">只有 '+displayed.length+' 組帶來曝光</span>',D.keywords.length+'語のうち、表示につながったのは'+displayed.length+'語'))}
 <p class="lead">${t('一開始，我想得很細。像「在台灣念完研究所後的工作簽證」，我把地點、學歷、時間和簽證種類都放進一組日文關鍵字，結果搜尋量太低。','最初は「台湾 大学院 卒業後 就職ビザ」のように、悩みを具体的な言葉にした。条件を重ねた語は検索量が少なかった。')}</p>
 <p style="margin-top:16px">${t('12 月 11 日，我把「想去哪裡留學」和「想念哪所大學」分開來看，加入了 18 組較短的日文關鍵字，有的泛指台灣的大學，有的直接寫出逢甲大學的校名，同時也暫停了 2 組意思重疊、字數較多的關鍵字。','12月11日、留学先を探す人向けの「台湾 大学」と、学校を絞った人向けの「逢甲大学」など短い18語を追加し、重複の多い2語を停止しました。')}</p>
 <div class="capnote">${detail(t('為什麼要加入較短的關鍵字？','短い語を増やした根拠'),t('12/14 凌晨查看報表時，原本的 50 組關鍵字中，47 組的搜尋量過低，2 組已暫停，只有 1 組符合放送資格。新增 18 組中，有 16 組符合資格。兩批投放時間不同，無法單靠這個比較判斷用詞長短的影響。','12/14未明の確認では、当初50語のうち検索量不足47語、停止2語、掲載資格あり1語。追加18語のうち16語に掲載資格があった。登録時期が異なるため、語の長さだけの効果は分からない。'))}</div>
